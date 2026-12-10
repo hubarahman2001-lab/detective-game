@@ -86,3 +86,6 @@ textarea.pad:focus{outline:2px solid var(--brass)}
 .sheet :focus-visible,.folder :focus-visible,.sus :focus-visible{outline:2px dashed var(--ink);outline-offset:3px}
 .pop{animation:pop .22s linear(0,.384,.667,.863,.986,1.05,1.07,1.061,1.037,1.012,1) both}@keyframes pop{from{transform:scale(.3);opacity:0}}
 @media(prefers-reduced-motion:reduce){.sheet{animation:none}.pop{animation:none}}
+
+/* no visible scroll bars (scrolling still works) */
+*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
