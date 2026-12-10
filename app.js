@@ -100,7 +100,7 @@ function accuse(){
    if(cur.suspects[pick.s].n===cur.culprit&&pick.m===cur.correct){m.remove();win()}
    else{wrong++;snd('bad');$('#msg',m).textContent=cur.suspects[pick.s].n===cur.culprit?'Right person, but that is not how it happened.':'The file will not hold. Check the records again.';
     if(window.gsap&&!calm)gsap.fromTo($('.sheet',m),{x:-10},{x:0,duration:.5,ease:'elastic.out(1,.3)'})}}}
- draw();document.body.appendChild(m);if(window.gsap&&!calm)gsap.from($('.sheet',m),{y:60,opacity:0,duration:.4,ease:ease()})}
+ draw();document.body.appendChild(m);}
 function win(){
  var n=(wrong===0&&hints<=1)?3:(wrong<=1&&hints<=2)?2:1;S.stars[cur.id]=Math.max(S.stars[cur.id]||0,n);save();snd('ok');
  var m=document.createElement('div');m.className='modal';

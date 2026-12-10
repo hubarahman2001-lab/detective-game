@@ -10,7 +10,8 @@ Three made-up detective cases. Read the brief, hear the suspects, search the rec
 
 ## Design resources used
 - Emil Kowalski and Charles design skills (read in full): easing, press scale, 44px targets, 12px text, hover only on real pointers, reduced motion
-- Ideas only, from the tool book list (their repos were not opened): SQLNoir and SQL Mysteries for the records-and-clues game shape, the paper-folder look from papercraft
+- papercraft skill (read: paper-ui.md and look.md): fibre-noise card texture, cut-edge and layered shadows, inked dashed focus ring, sheet-slide modal, ink-brown instead of black
+- Idea only (repos not opened): SQLNoir and SQL Mysteries for the records-and-clues game shape
 - GSAP (bundled, free standard licence) for the folder open, stamp slam and star pop; sounds synthesized with WebAudio
 - Fonts Fraunces and JetBrains Mono, self-hosted (OFL)
 
