@@ -12,7 +12,7 @@ Three made-up detective cases. Read the brief, hear the suspects, search the rec
 - Emil Kowalski and Charles design skills (read in full): easing, press scale, 44px targets, 12px text, hover only on real pointers, reduced motion
 - papercraft skill (read: paper-ui.md and look.md): fibre-noise card texture, cut-edge and layered shadows, inked dashed focus ring, sheet-slide modal, ink-brown instead of black
 - Idea only (repos not opened): SQLNoir and SQL Mysteries for the records-and-clues game shape
-- GSAP (bundled, free standard licence) for the folder open, stamp slam and star pop; sounds synthesized with WebAudio
+- GSAP (bundled, free standard licence) for the folder open, stamp slam and star pop; sounds made offline with earshot (README and CLI read, used: paper, stamp, ok, bad, pin, win mp3s in sounds/), with a WebAudio fallback if a file cannot play (not heard on a real device from this sandbox)
 - Fonts Fraunces and JetBrains Mono, self-hosted (OFL)
 
 ## Copyright

@@ -10,9 +10,11 @@ function ic(n,c){return '<svg class="ico '+(c||'')+'" aria-hidden="true"><use hr
 function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function $(s,r){return (r||document).querySelector(s)}
 function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
-/* sound: made with WebAudio, no files */
+/* sound: earshot-made mp3 files in sounds/, WebAudio synth as fallback */
 var ac;
-function snd(k){if(!S.sound)return;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();var t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.connect(g);g.connect(ac.destination);
+var SF={tick:'paper',stamp:'stamp',ok:'ok',bad:'bad'},AU={};
+function snd(k){if(!S.sound)return;try{if(SF[k]){var a=AU[k]||(AU[k]=new Audio('sounds/'+SF[k]+'.mp3'));a.currentTime=0;var pr=a.play();if(pr&&pr.catch)pr.catch(function(){synth(k)});return}}catch(e){}synth(k)}
+function synth(k){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();var t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.connect(g);g.connect(ac.destination);
  var p={tick:[900,.04,.05,'square'],stamp:[90,.22,.3,'sine'],ok:[660,.3,.12,'triangle'],bad:[140,.25,.12,'sawtooth']}[k];
  o.type=p[3];o.frequency.setValueAtTime(p[0],t);if(k==='stamp')o.frequency.exponentialRampToValueAtTime(40,t+.2);if(k==='ok')o.frequency.setValueAtTime(990,t+.12);
  g.gain.setValueAtTime(p[2],t);g.gain.exponentialRampToValueAtTime(.001,t+p[1]);o.start(t);o.stop(t+p[1]+.02)}catch(e){}}
