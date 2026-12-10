@@ -9,10 +9,9 @@ Three made-up detective cases. Read the brief, hear the suspects, search the rec
 - Plain HTML, CSS and JS. No account, no ads, no build step.
 
 ## Design resources used
-- Query-and-clues game shape from SQLNoir / SQL Mysteries (own cases, no copied content)
-- Paper-folder look from the papercraft idea; motion rules from the rulebook (ease-out, short stagger, press scale)
-- GSAP (bundled, free standard licence) for the folder open, stamp slam and star pop
-- Animation Dictionary ideas for the stamp effect; sounds synthesized with WebAudio (uisfx was not reachable)
+- Emil Kowalski and Charles design skills (read in full): easing, press scale, 44px targets, 12px text, hover only on real pointers, reduced motion
+- Ideas only, from the tool book list (their repos were not opened): SQLNoir and SQL Mysteries for the records-and-clues game shape, the paper-folder look from papercraft
+- GSAP (bundled, free standard licence) for the folder open, stamp slam and star pop; sounds synthesized with WebAudio
 - Fonts Fraunces and JetBrains Mono, self-hosted (OFL)
 
 ## Copyright
