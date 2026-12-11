@@ -95,3 +95,24 @@ textarea.pad:focus{outline:2px solid var(--brass)}
 #acc::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 35%,rgba(246,234,212,.28) 50%,transparent 65%);transform:translateX(-120%);animation:shim 4.5s var(--ease-out,cubic-bezier(.23,1,.32,1)) 1.2s infinite;pointer-events:none}
 @keyframes shim{0%,60%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
 @media (prefers-reduced-motion:reduce){#acc::after{animation:none}}
+
+/* atmosphere: rain on the harbour, lighthouse beam, fog, mugshots, red thread */
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+#app{position:relative;z-index:1}
+.top h1{display:flex;align-items:center;gap:10px}
+.lh{width:34px;height:34px;color:var(--brass);flex:none;filter:drop-shadow(0 0 8px #ffd98a88);animation:lamp 3.2s ease-in-out infinite}
+@keyframes lamp{50%{filter:drop-shadow(0 0 16px #ffd98acc);color:#f1cf7a}}
+.case.done::after{content:"CLOSED";position:absolute;right:18px;top:40%;font:800 22px var(--serif);letter-spacing:.14em;color:var(--red);border:3px solid var(--red);padding:2px 10px;border-radius:5px;transform:rotate(-12deg);opacity:.75;pointer-events:none}
+.case{position:relative}
+.sus{grid-template-columns:78px 1fr;column-gap:14px;align-items:start}
+.sus>*:not(.mug){grid-column:2}
+.mug{grid-column:1;grid-row:1/4;width:78px;height:98px;border-radius:3px;overflow:hidden;box-shadow:0 0 0 3px #fff8,0 0 0 4px #0005,var(--contact);transform:rotate(-2deg);animation:flash .6s ease-out both}
+@keyframes flash{0%{filter:brightness(4)}100%{filter:none}}
+.sus q{min-height:3em}
+.note{position:relative}
+.note::before{content:"";position:absolute;left:-5px;top:-6px;width:13px;height:13px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff8a7e,#b3322a 60%,#6d1710);box-shadow:1px 3px 2px #0006}
+.nb .note:not(:last-of-type)::after{content:"";position:absolute;left:2px;top:100%;width:2px;height:14px;background:var(--red)}
+.folder p.type::after{content:"";display:inline-block;width:2px;height:1em;background:var(--ink);margin-left:2px;vertical-align:-2px;animation:blink 1s steps(2) infinite}
+.folder p.type.done::after{display:none}
+@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.lh,.mug,.folder p.type::after{animation:none}}
